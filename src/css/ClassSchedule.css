@@ -1,0 +1,215 @@
+/* ==================================== */
+/* 1. ESTILOS GLOBALES / BASE           */
+/* ==================================== */
+
+/* Asume que tienes importada la fuente 'Inter' (o una similar de sistema) */
+
+
+.schedule-page-container {
+    min-height: 100vh;
+    background-color: #ffffff; 
+}
+
+.schedule-section {
+    /* Mantenemos el padding general */
+    padding-top: 4rem; 
+    padding-bottom: 4rem; 
+    padding-left: 1rem; 
+    padding-right: 1rem; 
+}
+
+@media (min-width: 768px) {
+    .schedule-section {
+        padding-left: 2rem; 
+        padding-right: 2rem; 
+    }
+}
+
+.schedule-max-width {
+    max-width: 64rem; 
+    margin-left: auto; 
+    margin-right: auto; 
+}
+
+
+/* ==================================== */
+/* 2. ENCABEZADO                        */
+/* ==================================== */
+
+.schedule-header {
+    text-align: center;
+    /* Mayor margen para separarlo de la tarjeta */
+    margin-bottom: 4rem; 
+}
+
+.schedule-title {
+    /* Más oscuro y grande como en la imagen */
+    font-size: 2.5rem; 
+    font-weight: 500; /* Medium para un aspecto más moderno */
+    margin-bottom: 0.5rem; 
+    color: #1f2937; 
+}
+
+@media (min-width: 768px) {
+    .schedule-title {
+        font-size: 3rem; 
+    }
+}
+
+.schedule-subtitle {
+    /* Color de texto más suave */
+    color: #6b7280; 
+    font-size: 1rem; 
+    font-weight: 300;
+}
+
+
+/* ==================================== */
+/* 3. TARJETA CONTENEDORA DE HORARIO    */
+/* ==================================== */
+
+.schedule-card {
+    /* Fondo más discreto */
+    padding: 3rem 2rem; 
+    background-color: #ffffff; 
+    border: 1px solid #e5e7eb; 
+    border-radius: 1rem; /* Bordes más redondeados */
+    box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.05); /* Sombra muy sutil */
+}
+
+@media (min-width: 768px) {
+    .schedule-card {
+        padding: 3rem 4rem; /* Más espacio interior */
+    }
+}
+
+.schedule-day-block--spacer {
+    /* Separación entre días */
+    margin-top: 2.5rem; 
+}
+
+.schedule-day-title {
+    /* Estilo del día como en la imagen: oscuro, seminegrita y con margen */
+    font-size: 1.125rem; /* text-lg */
+    font-weight: 600; /* semibold */
+    margin-bottom: 1.5rem; 
+    color: #1f2937; 
+    padding-left: 0.5rem; /* Pequeño ajuste para alineación */
+}
+
+
+/* ==================================== */
+/* 4. ITEMS DE CLASE (SESIONES)         */
+/* ==================================== */
+
+.schedule-class-list {
+    /* Separación entre items */
+    gap: 0.5rem; 
+}
+
+.schedule-class-item {
+    /* Diseño de fila: Más padding vertical y fondo al pasar el ratón */
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
+    background-color: #fafafa;
+    margin: 10px;
+    gap: 1rem; 
+    align-items: center;
+    padding: 1.25rem 0.5rem; /* Mayor padding vertical */
+    border-radius: 0.5rem; 
+    transition: background-color 0.2s ease-in-out; 
+    cursor: pointer;
+    border: 1px solid transparent; 
+}
+
+@media (min-width: 768px) {
+    .schedule-class-item {
+        /* Grid de escritorio */
+        grid-template-columns: 100px 80px 1fr 180px; 
+    }
+}
+
+.schedule-class-item:hover {
+    /* Fondo muy claro al pasar el ratón (gris muy pálido) */
+    background-color: #fcfcfd; 
+}
+
+/* 4a. Elementos dentro del Item de Clase */
+
+.schedule-time {
+    /* La hora es discreta y delgada */
+    color: #374151; /* Gris oscuro */
+    font-weight: 400; /* Normal */
+    font-size: 0.95rem; 
+}
+
+.schedule-duration {
+    /* Duración como texto secundario y más pequeño */
+    color: #6b7280; 
+    font-size: 0.85rem; 
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .schedule-duration {
+        display: block; 
+    }
+}
+
+.schedule-name {
+    /* Nombre de la clase en negrita como en la imagen */
+    font-weight: 600; 
+    color: #1f2937; 
+    font-size: 0.95rem; 
+    grid-column: span 2 / span 2; 
+}
+
+@media (min-width: 768px) {
+    .schedule-name {
+        grid-column: span 1 / span 1; 
+    }
+}
+
+.schedule-instructor {
+    /* Texto del instructor como el más sutil, alineado a la derecha en móvil */
+    color: #6b7280; 
+    font-size: 0.85rem; 
+    text-align: right; 
+    font-weight: 400;
+}
+
+@media (min-width: 768px) {
+    .schedule-instructor {
+        text-align: left; 
+    }
+}
+
+
+/* Botón de reserva */
+.schedule-button-container {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.schedule-button {
+  background-color: #16802b;
+  color: white;
+
+  border: none;
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.schedule-button:hover {
+  background-color: #0f5c1f;
+  transform: translateY(-2px);
+}
+
+.schedule-button:active {
+  transform: translateY(0);
+}

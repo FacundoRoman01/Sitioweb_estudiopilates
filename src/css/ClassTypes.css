@@ -1,0 +1,94 @@
+.class-types-section {
+  background-color: #fff;
+  padding: 4rem 1rem;
+}
+
+.class-types-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.class-types-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.class-types-header h2 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.class-types-header p {
+  font-size: 1.125rem;
+  color: #6b7280;
+}
+
+/* Grid layout */
+.class-types-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .class-types-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Card */
+.class-card {
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.class-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+  .class-card {
+    flex-direction: row;
+  }
+}
+
+/* Imagen */
+.class-card-image {
+  flex: 2;
+  height: 12rem;
+}
+
+.class-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Contenido */
+.class-card-content {
+  flex: 3;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.class-card-content h3 {
+  font-size: 1.5rem;
+  color: #111827;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.class-card-content p {
+  color: #4b5563;
+  line-height: 1.6;
+}

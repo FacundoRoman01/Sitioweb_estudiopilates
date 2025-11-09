@@ -1,0 +1,47 @@
+/* 1. Contenedor principal del separador */
+.separator-line {
+    /* Centra todo el contenido (la imagen) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Asegura un ancho completo y da espacio */
+    width: 100%;
+    height: 100px; /* Altura suficiente para mostrar el logo y la línea */
+    position: relative; /* Clave para posicionar la línea interior */
+    padding: 0 20px;
+    box-sizing: border-box; /* Incluye padding y borde en el ancho total */
+}
+
+/* 2. Creación de la línea punteada */
+.separator-line::before {
+    content: "";
+    position: absolute;
+    top: 50%; /* Centra verticalmente */
+    left: 0;
+    right: 0;
+    height: 1px; /* La altura de la línea visible */
+    z-index: 10;
+    
+    /* Crea la línea punteada. Usamos un borde inferior punteado */
+    border-bottom: 1px dotted #ccc; /* Un color gris claro para los puntos */
+    /* Puedes probar 'dashed' en lugar de 'dotted' si lo prefieres */
+}
+
+/* 3. Estilo del logo (la hoja verde) */
+.separator-logo {
+    /* Mueve la imagen por encima de la línea */
+    z-index: 20; 
+    
+    /* Opcional: Asegura un fondo blanco para "cortar" la línea debajo */
+    background-color: white; 
+    color: #16802bed;
+    padding: 0 15px; /* Pequeño padding para asegurar que corta la línea */
+    
+    /* Define el tamaño de la imagen */
+    width: 55px; 
+    height: auto;
+    
+    /* Opcional: Centra la imagen si usas una etiqueta <img> */
+    display: block;
+}

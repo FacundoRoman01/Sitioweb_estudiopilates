@@ -1,0 +1,99 @@
+/* Hero Section */
+.hero-section {
+  padding-top: 8rem;
+  padding-bottom: 4rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.hero-container {
+  max-width: 56rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Rating Stars */
+.hero-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.star-icon {
+  fill: #16802b
+;
+  color: #16802b
+;
+}
+
+.hero-rating-text {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+/* Headlines */
+.hero-title {
+  font-size: 56px;
+  font-weight: 100;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 56px;
+  font-weight: 300;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  color: #111827;
+  margin-bottom: 2rem;
+}
+
+/* Description */
+.hero-description {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin-bottom: 2.5rem;
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* CTA Button */
+.hero-button {
+  background-color: #16802b
+;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 1.5rem 2rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.hero-button:hover {
+  background-color: #1f1f1f;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .hero-title,
+  .hero-subtitle {
+    font-size: 3.75rem;
+  }
+
+  .hero-description {
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-title,
+  .hero-subtitle {
+    font-size: 4.5rem;
+  }
+}

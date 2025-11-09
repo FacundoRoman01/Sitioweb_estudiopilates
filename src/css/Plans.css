@@ -1,0 +1,140 @@
+/* Variables de color */
+:root {
+  --color-primary: #4CAF50; /* Verde principal */
+  --color-light-green: #e6ffe6; /* Verde muy claro para el fondo popular */
+  --color-text-dark: #333;
+  --color-text-light: #666;
+  --color-white: #ffffff;
+  --color-button: #2e7d32; /* Verde más oscuro para el botón */
+}
+
+.precios-container {
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+  text-align: center;
+  background-color: var(--color-white);
+}
+
+.precios-titulo {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--color-text-dark);
+  margin-bottom: 10px;
+}
+
+.precios-subtitulo {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+  line-height: 1.5;
+}
+
+.planes-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.plan-card {
+  background-color: var(--color-white);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease;
+  border: 1px solid #eee; /* Borde sutil */
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.plan-card--popular {
+  border: 2px solid var(--color-primary); /* Borde más visible */
+  background-color: var(--color-light-green); /* Fondo ligeramente verde */
+  position: relative;
+  padding-top: 60px; /* Espacio para la insignia de popular */
+}
+
+.popular-badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.plan-titulo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  margin-bottom: 10px;
+}
+
+.plan-descripcion {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  min-height: 40px; /* Para alinear el precio */
+  margin-bottom: 20px;
+}
+
+.plan-precio-box {
+    margin: 20px 0;
+}
+
+.plan-precio {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--color-text-dark);
+  line-height: 1;
+}
+
+.plan-detalle {
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+  margin-top: 10px;
+}
+
+.boton-reserva {
+  background-color: var(--color-button);
+  color: var(--color-white);
+  border: none;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.boton-reserva:hover {
+  background-color: #388e3c;
+  transform: translateY(-2px);
+}
+
+/* Media query para hacer el grid más responsivo en móviles */
+@media (max-width: 900px) {
+    .planes-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .plan-card {
+        max-width: 80%;
+    }
+}
