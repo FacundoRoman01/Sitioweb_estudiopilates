@@ -6,6 +6,11 @@ import HeroGallery from '../components/HeroGallery.jsx'
 import Instructors from '../components/Instructors.jsx'
 import SectionSeparator from '../components/SectionSeparator.jsx'
 import Plans from '../components/Plans.jsx'
+import InfiniteCarousel from '../components/InfiniteCarousel.jsx'
+import OurStudio from '../components/OurStudio.jsx'
+import AboutLocation from '../components/AboutLocation.jsx'
+import FAQ from '../components/FAQ.jsx'
+import Footer from '../components/Footer.jsx'
 
 
 const Home = () => {
@@ -15,15 +20,43 @@ const Home = () => {
       <Hero />
       <HeroGallery />
       <SectionSeparator />
-      <Instructors />
+      
+      <div id="instructors">
+        <Instructors />
+      </div>
       <SectionSeparator />
-      <ClassTypes />
+      
+      <div id="classes">
+        <ClassTypes />
+      </div>
       <SectionSeparator />
-      <ClassSchedule />
+      
+      <div id="schedule">
+        <ClassSchedule />
+      </div>
       <SectionSeparator />
-      <Plans />
+      
+      <div id="pricing">
+        <Plans />
+      </div>
       <SectionSeparator />
-
+      
+      <div id="studio">
+        <OurStudio />
+        <InfiniteCarousel />
+      </div>
+      <SectionSeparator />
+      
+      <div id="location">
+        <AboutLocation />
+      </div>
+      <SectionSeparator />
+      
+      <div id="faq">
+        <FAQ />
+      </div>
+      
+      <Footer />
     </div>
   )
 }

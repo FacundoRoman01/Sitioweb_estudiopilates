@@ -1,37 +1,61 @@
-/* HeroGallery.css */
-
-/* 1. Contenedor principal de la sección */
+/* --- Tu código original --- */
 .hero-gallery {
-    display: flex; /* Necesario si queremos centrar el gallery-container */
-    justify-content: center; /* Centra el contenedor horizontalmente */
-    align-items: center; /* Centra el contenedor verticalmente */
-    padding-bottom: 100px;
-    /* Fondo claro para que se noten los bordes */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 100px;
 }
 
-/* 2. El contenedor Flexbox (gallery-container) */
 .gallery-container {
-    display: flex;
-    flex-direction: row; /* Coloca las imágenes una al lado de la otra */
-    gap: 16px; /* Espacio entre cada imagen, como se ve en la foto */
-    justify-content: center; /* Centra los ítems dentro del contenedor */
-    align-items: flex-start; /* Alinea los ítems por la parte superior */
-    padding: 20px;
-    /* max-width: 1200px;  Ajusta este valor según el ancho deseado */
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
 }
 
-/* 3. El contenedor de cada imagen (gallery-item) */
 .gallery-item {
-    /* Aquí se define la "caja" de la imagen, que puede tener tamaño fijo */
-    overflow: hidden; /* Esto es CLAVE para que el border-radius afecte a la imagen */
-    border-radius: 20px; /* Borde redondeado visible en la imagen original */
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra sutil opcional */
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-/* 4. La imagen en sí */
 .gallery-image {
-    width: 100%; /* La imagen ocupa el 100% del ancho del .gallery-item */
-    height: 100%; /* La imagen ocupa el 100% del alto del .gallery-item */
-    object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse, recortando si es necesario */
-    display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- 🔹 Ajustes responsive (solo esto agregado) --- */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .gallery-container {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .gallery-item {
+    width: 45% !important;
+    height: auto !important;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  .gallery-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery-item {
+    width: 90% !important;
+    height: auto !important;
+  }
+
+  .hero-gallery {
+    padding-bottom: 60px;
+  }
 }

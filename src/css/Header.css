@@ -1,118 +1,106 @@
-/* Header.css */
-
-/* Header Base (fixed top-0 left-0 right-0, etc.) */
+/* ====== HEADER GENERAL ====== */
 .header {
-  /* Propiedades de Tailwind combinadas: fixed top-0 left-0 right-0 z-50 */
   position: fixed;
   top: 0;
   left: 0;
-  right: 0;
-  z-index: 50;
-
-  /* Propiedades de Tailwind combinadas: bg-background/95 backdrop-blur-sm */
-  /* Adaptado de tus valores CSS */
-  background-color: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(8px);
-  
-  /* Propiedades de Tailwind combinadas: border-b border-border */
-  /* Adaptado de tus valores CSS */
-  border-bottom: 1px solid #e5e7eb;
+  width: 100%;
+  padding: 18px 40px;
+  background: transparent; /* Inicialmente transparente */
+  transition: all 0.3s ease;
+  z-index: 1000;
 }
 
-/* Navigation Container (container mx-auto px-6 py-4) */
+.header.scrolled {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px); /* Efecto vidrio */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== NAV INTERNO ====== */
 .header-nav {
-  max-width: 1280px; /* similar a 'container mx-auto' */
-  margin: 0 auto;    /* similar a 'mx-auto' */
-  padding: 1rem 1.5rem; /* similar a 'px-6 py-4' */
+  display: flex;
+  flex-direction: column;
 }
 
-/* Flex Container (flex items-center justify-between) */
 .header-content {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
 }
 
-/* Logo Container (flex items-center gap-3) */
-.header-logo {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem; /* similar a 'gap-3' */
-}
-
-.header-logo-img {
-  height: 2.5rem; /* similar a 'h-10' */
-  width: 2.5rem;  /* similar a 'w-10' */
-}
-
-/* Logo Text (text-lg font-semibold text-foreground) */
+/* ====== LOGO ====== */
 .header-logo-text {
-  font-size: 1.125rem; /* similar a 'text-lg' */
-  font-weight: 600;    /* similar a 'font-semibold' */
-  color: #111827;      /* similar a 'text-foreground' */
+  font-size: 16px;
+  font-weight: 600;
+  color: #192119;
+  letter-spacing: 0.5px;
 }
 
-/* Desktop Navigation (hidden lg:flex items-center gap-8) */
+/* ====== NAV DESKTOP ====== */
 .header-desktop-nav {
-  display: none; /* similar a 'hidden' por defecto */
-  align-items: center;
-  gap: 2rem; /* similar a 'gap-8' */
+  display: flex;
+  gap: 25px;
 }
 
-/* Desktop Nav Links (text-sm font-medium text-muted-foreground hover:text-foreground transition-colors) */
 .header-nav-link {
-  font-size: 0.875rem; /* similar a 'text-sm' */
-  font-weight: 500;    /* similar a 'font-medium' */
-  color: #6b7280;      /* similar a 'text-muted-foreground' */
+  color: #192119;
   text-decoration: none;
-  transition: color 0.2s;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  font-size: 14px;
 }
 
 .header-nav-link:hover {
-  color: #111827; /* similar a 'hover:text-foreground' */
+  color: #16802b; /* Verde del proyecto */
 }
 
-/* Mobile Menu Button (lg:hidden p-2 text-foreground) */
+/* ====== BOTÓN MOBILE ====== */
 .header-mobile-button {
-  display: block; /* por defecto */
-  padding: 0.5rem; /* similar a 'p-2' */
-  color: #111827; /* similar a 'text-foreground' */
+  display: none;
   background: none;
   border: none;
+  color: #111;
   cursor: pointer;
 }
 
-/* Mobile Navigation (pt-4 pb-2 space-y-2) */
-.header-mobile-nav {
-  padding-top: 1rem;     /* similar a 'pt-4' */
-  padding-bottom: 0.5rem; /* similar a 'pb-2' */
-  display: flex;
+/* ====== MENÚ MOBILE ====== */
+.header-mobile-menu {
+  display: none;
   flex-direction: column;
-  gap: 0.5rem;           /* similar a 'space-y-2' */
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Mobile Nav Links (block py-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors) */
 .header-mobile-link {
-  display: block;
-  padding: 0.5rem 0;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: #6b7280;
+  color: #111;
   text-decoration: none;
-  transition: color 0.2s;
+  padding: 12px 0;
+  font-weight: 500;
+  transition: color 0.3s ease;
 }
 
 .header-mobile-link:hover {
-  color: #111827;
+  color: #16802b;
 }
 
-/* Responsive Design (Para hacer visible el Desktop Nav y ocultar el botón móvil en pantallas grandes) */
-@media (min-width: 1024px) { /* similar a 'lg:' */
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
   .header-desktop-nav {
-    display: flex; /* similar a 'lg:flex' */
+    display: none;
   }
 
   .header-mobile-button {
-    display: none; /* similar a 'lg:hidden' */
+    display: block;
+  }
+
+  .header-mobile-menu {
+    display: flex;
   }
 }

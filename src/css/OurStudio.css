@@ -1,0 +1,121 @@
+/* Our Studio Section Styles */
+.our-studio {
+  padding: 80px 20px;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1a1a1a;
+}
+
+.section-description {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  text-align: center;
+  color: #666666;
+  max-width: 600px;
+  margin: 0 auto 60px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 60px;
+}
+
+.feature-card {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(230, 233, 235);
+  border-radius: 40px;
+  box-shadow: 
+    rgba(189, 189, 189, 0.075) 0px 0.421531px 1.60182px -0.583333px, 
+    rgba(189, 189, 189, 0.082) 0px 1.60197px 6.0875px -1.16667px, 
+    rgba(189, 189, 189, 0.13) 0px 7px 26.6px -1.75px;
+  width: 100%;
+  opacity: 1;
+  padding: 40px 30px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    rgba(189, 189, 189, 0.1) 0px 0.5px 2px -0.583333px, 
+    rgba(189, 189, 189, 0.12) 0px 2px 8px -1.16667px, 
+    rgba(189, 189, 189, 0.18) 0px 10px 35px -1.75px;
+}
+
+.icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin-bottom: 24px;
+  color: #2d8659;
+}
+
+.icon-wrapper svg {
+  width: 40px;
+  height: 40px;
+}
+
+.feature-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #192119;
+}
+
+.feature-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666666;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .our-studio {
+    padding: 60px 20px;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+  }
+
+  .section-description {
+    font-size: 1rem;
+    margin-bottom: 40px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feature-card {
+    padding: 30px 20px;
+  }
+
+  .feature-title {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 2rem;
+  }
+}

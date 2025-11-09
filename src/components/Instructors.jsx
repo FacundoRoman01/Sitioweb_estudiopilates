@@ -13,7 +13,7 @@ const instructors = [
   {
     name: "Emily Carter",
     specialty:
-      "Restorative & core strength specialist (teaches beginner & reformer)",
+      "Especialista en fuerza del core y pilates restaurativo (enseña clases para principiantes y con reformer)",
     image: emilyImage,
     socials: {
       instagram: "#",
@@ -22,7 +22,7 @@ const instructors = [
   {
     name: "Jake Rivera",
     specialty:
-      "Dynamic & surf training (teaches Pilates for surfers & strength flow)",
+      "Entrenamiento dinámico y para surfistas (enseña pilates para surfistas y flujo de fuerza)",
     image: jakeImage,
     socials: {
       instagram: "#",
@@ -31,7 +31,7 @@ const instructors = [
   {
     name: "Sophie Lin",
     specialty:
-      "Flexibility & posture coach (teaches stretch & mobility Pilates)",
+      "Coach de flexibilidad y postura (enseña pilates de estiramiento y movilidad)",
     image: sophieImage,
     socials: {
       instagram: "#",
@@ -52,7 +52,7 @@ const Instructors = () => {
             transition={{ duration: 0.7, ease: "easeOut" }}
             viewport={{ once: true }}
           >
-            Meet your instructors
+            Conocé a tus instructoras e instructores
           </motion.h2>
 
           {/* ✨ Animación de la descripción */}
@@ -63,8 +63,8 @@ const Instructors = () => {
             transition={{ delay: 0.2, duration: 0.7, ease: "easeOut" }}
             viewport={{ once: true }}
           >
-            Certified instructors who bring energy, experience, and a personal
-            touch to every session.
+            Instructores certificados que aportan energía, experiencia y un toque
+            personal a cada clase.
           </motion.p>
         </div>
 

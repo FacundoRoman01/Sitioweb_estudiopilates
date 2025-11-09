@@ -1,9 +1,9 @@
 /* Hero Section */
 .hero-section {
-  padding-top: 8rem;
-  padding-bottom: 4rem;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
+  padding-top: 6rem;
+  padding-bottom: 3rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
 }
 
 .hero-container {
@@ -22,68 +22,165 @@
 }
 
 .star-icon {
-  fill: #16802b
-;
-  color: #16802b
-;
+  fill: #16802b;
+  color: #16802b;
+  width: 20px;
+  height: 20px;
 }
 
 .hero-rating-text {
-  font-size: 0.875rem;
-  color: #6b7280;
-  margin-bottom: 2rem;
+  font-size: 0.8125rem;
+  color: #6b6e6b;
+  margin-bottom: 1.5rem;
 }
 
-/* Headlines */
+/* Headlines - Mobile First */
 .hero-title {
-  font-size: 56px;
+  font-size: 2rem;
   font-weight: 100;
-  color: #111827;
-  margin-bottom: 1rem;
+  color: #192119;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
 }
 
 .hero-subtitle {
-  font-size: 56px;
+  font-size: 2rem;
   font-weight: 300;
   font-family: Georgia, 'Times New Roman', serif;
   font-style: italic;
-  color: #111827;
-  margin-bottom: 2rem;
+  color: #192119;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
 }
 
 /* Description */
 .hero-description {
-  font-size: 1.125rem;
+  font-size: 1rem;
+  line-height: 1.6;
   color: #6b7280;
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
   max-width: 42rem;
   margin-left: auto;
   margin-right: auto;
+  padding: 0 0.5rem;
 }
 
 /* CTA Button */
 .hero-button {
-  background-color: #16802b
-;
+  background-color: #16802b;
   color: #fff;
   font-size: 1rem;
   font-weight: 600;
-  padding: 1.5rem 2rem;
+  padding: 1rem 2rem;
   border-radius: 9999px;
   border: none;
   cursor: pointer;
-  transition: background-color 0.2s;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 280px;
 }
 
 .hero-button:hover {
-  background-color: #1f1f1f;
+  background-color: #125e22;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(22, 128, 43, 0.3);
+}
+
+.hero-button:active {
+  transform: translateY(0);
 }
 
 /* Responsive Design */
-@media (min-width: 768px) {
+
+/* Small phones */
+@media (max-width: 374px) {
+  .hero-section {
+    padding-top: 5rem;
+  }
+
   .hero-title,
   .hero-subtitle {
-    font-size: 3.75rem;
+    font-size: 1.75rem;
+  }
+
+  .hero-description {
+    font-size: 0.9375rem;
+  }
+
+  .star-icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Phones */
+@media (min-width: 375px) and (max-width: 639px) {
+  .hero-title,
+  .hero-subtitle {
+    font-size: 2.25rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 640px) and (max-width: 767px) {
+  .hero-section {
+    padding-top: 7rem;
+  }
+
+  .hero-title,
+  .hero-subtitle {
+    font-size: 2.75rem;
+  }
+
+  .hero-description {
+    font-size: 1.0625rem;
+  }
+
+  .star-icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Medium tablets and up */
+@media (min-width: 768px) {
+  .hero-section {
+    padding-top: 8rem;
+    padding-bottom: 4rem;
+  }
+
+  .hero-title,
+  .hero-subtitle {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-rating-text {
+    font-size: 0.875rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-description {
+    font-size: 1.125rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-button {
+    width: auto;
+    padding: 1.25rem 2.5rem;
+  }
+
+  .star-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Large tablets */
+@media (min-width: 1024px) {
+  .hero-title,
+  .hero-subtitle {
+    font-size: 4rem;
   }
 
   .hero-description {
@@ -91,9 +188,15 @@
   }
 }
 
-@media (min-width: 1024px) {
+/* Desktop */
+@media (min-width: 1280px) {
   .hero-title,
   .hero-subtitle {
-    font-size: 4.5rem;
+    font-size: 3.5rem;
+  }
+
+  .hero-button {
+    padding: 1.0rem 1rem;
+    font-size: 1.0625rem;
   }
 }
